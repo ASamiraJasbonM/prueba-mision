@@ -5,14 +5,14 @@ description = "Backend Django y DRF de DataPulse Latam"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "Django==5.2.19",
-    "djangorestframework==3.18.2",
+    "djangorestframework==3.18.3",
     "djangorestframework-simplejwt==5.5.1",
     "django-cors-headers==4.9.0",
     "django-environ==0.14.0",
     "django-filter==26.2",
     "drf-spectacular==0.30.0",
     "psycopg[binary]==3.3.9",
-    "reportlab==5.1.0",
+    "reportlab==5.1.2",
     "requests==2.34.2",
     "PyYAML==6.0.3",
     "pillow==13.0.0",
